@@ -1,0 +1,15 @@
+import datetime
+#current date and time
+now=datetime.datetime.now()
+print("current date:",now.date())
+print("current time:",now.time())
+print("current date& time:",now)
+#create a specific date
+birthday=datetime.date(2005,5,15)
+print("birthday:",birthday)
+#calculate age in years
+today=datetime.date.today()
+age=today.year-birthday.year
+if(today.month,today.day)<(birthday.month,birthday.day):
+    age=1
+    print("age:",age)
