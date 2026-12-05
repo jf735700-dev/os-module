@@ -1,0 +1,13 @@
+#sys module
+
+import sys
+#python version
+print("python version:",sys.version)
+#platform
+print("platform:",sys.platform)
+#maximum integer size
+print("maximum integer:",sys.maxsize)
+#python executable location
+print("python location:",sys.executable)
+#command line arguments
+print("arguments:",sys.argv)
