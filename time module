@@ -1,0 +1,16 @@
+import time
+print("program started")
+#current timestamp
+print("timestamp:",time.time())
+#current local time
+print("local time:",time.ctime())
+#delay execution
+print("waiting....")
+time.sleep(2)
+print("2 seconds completed")
+#measure execution time
+start=time.time()
+for i in range(1000000):
+    pass
+end=time.time()
+print("execution time:",end-start)
