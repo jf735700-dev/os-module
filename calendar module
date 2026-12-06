@@ -1,0 +1,12 @@
+import calendar
+year=2026
+month=11
+#display complete year
+print(calendar.calendar(year))
+#display particular month
+print(calendar.month(year,month))
+#check leap year
+print("is leap year:",calendar.isleap(year))
+#number of days in a month
+print("days:",calendar.monthrange(year,month)[1])
+
